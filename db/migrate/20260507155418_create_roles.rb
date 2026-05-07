@@ -1,0 +1,11 @@
+class CreateRoles < ActiveRecord::Migration[8.1]
+  def change
+    create_table :roles do |t|
+      t.integer "actor_id"
+      t.integer "movie_id"
+      t.string "role_name"
+      
+      t.timestamps
+    end
+  end
+end
